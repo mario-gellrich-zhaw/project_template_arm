@@ -1,6 +1,10 @@
 {
-	"name": "Python 3.11 with Jupyter and PDF Preview",
-	"image": "mcr.microsoft.com/devcontainers/python:3.11",
+	"name": "ARM Wetter und Verkehr (Python 3.14)",
+	"image": "mcr.microsoft.com/devcontainers/python:3.14",
+
+	"hostRequirements": {
+		"memory": "8gb"
+	},
 
 	"customizations": {
 		"vscode": {
@@ -20,10 +24,11 @@
 			"settings": {
 				"workbench.colorTheme": "Default Dark+",
 				"editor.rulers": [80],
-				"workbench.iconTheme": "vs-seti"
+				"workbench.iconTheme": "vs-seti",
+				"python.defaultInterpreterPath": "/usr/local/bin/python"
 			}
 		}
 	},
 
-	"postCreateCommand": "pip install -r requirements.txt"
+	"postCreateCommand": "bash scripts/setup_codespace.sh"
 }

@@ -1,0 +1,24 @@
+test,mode,statistic,value,df,p,decision,bonferroni
+t-Test unabhängig: Regentag vs. trocken,Fussverkehr,t,-13.668615506946907,1089,2.267301360329557e-39,H0 verwerfen,signifikant
+t-Test unabhängig: Regentag vs. trocken,Veloverkehr,t,-8.675263757801492,1094,1.470586763125686e-17,H0 verwerfen,signifikant
+t-Test unabhängig: Regentag vs. trocken,MIV,t,0.4782312023104573,1093,0.6325812929112126,H0 beibehalten,nicht signifikant
+t-Test gepaart: Zählstellen,Veloverkehr,t,-10.838563692642007,12,1.4903702170565943e-07,H0 verwerfen,signifikant
+t-Test gepaart: Zählstellen,MIV,t,0.6747338938248445,7,0.5214988527906097,H0 beibehalten,nicht signifikant
+ANOVA: Regenkategorie,Fussverkehr,F,107.21929300166155,"2, 1088",3.1490012303280117e-43,H0 verwerfen,signifikant
+ANOVA: Regenkategorie,Veloverkehr,F,54.44472619413511,"2, 1093",2.883740669617222e-23,H0 verwerfen,signifikant
+ANOVA: Regenkategorie,MIV,F,1.3272718664365104,"2, 1092",0.2656272568591,H0 beibehalten,nicht signifikant
+Chi-Quadrat: Regentag × Tag über Mittel,Fussverkehr,χ²,136.55868621320218,1,1.5059633470274564e-31,H0 verwerfen,signifikant
+Chi-Quadrat: Regentag × Tag über Mittel,Veloverkehr,χ²,64.62773748600598,1,9.047275079203898e-16,H0 verwerfen,signifikant
+Chi-Quadrat: Regentag × Tag über Mittel,MIV,χ²,0.25921067203588355,1,0.6106629528928804,H0 beibehalten,nicht signifikant
+Pearson: Temperatur,Fussverkehr,r,0.347968015917718,1089,2.0839884123342158e-32,H0 verwerfen,signifikant
+Pearson: Niederschlag,Fussverkehr,r,-0.37959028105886267,1089,1.0212107747752255e-38,H0 verwerfen,signifikant
+Pearson: Sonnenschein,Fussverkehr,r,0.6251656311571733,1089,2.3769944835974711e-119,H0 verwerfen,signifikant
+Pearson: Wind,Fussverkehr,r,-0.220863140268339,1089,1.6055310652237606e-13,H0 verwerfen,signifikant
+Pearson: Temperatur,Veloverkehr,r,0.6330700046629857,1094,8.33557309612305e-124,H0 verwerfen,signifikant
+Pearson: Niederschlag,Veloverkehr,r,-0.28492015084505645,1094,6.462729788404725e-22,H0 verwerfen,signifikant
+Pearson: Sonnenschein,Veloverkehr,r,0.6144963255944762,1094,8.851889073926162e-115,H0 verwerfen,signifikant
+Pearson: Wind,Veloverkehr,r,-0.21317771849944192,1094,9.92704782122904e-13,H0 verwerfen,signifikant
+Pearson: Temperatur,MIV,r,0.025957855116967632,1093,0.39082106665972904,H0 beibehalten,nicht signifikant
+Pearson: Niederschlag,MIV,r,-0.005205426632608519,1093,0.8633934428757221,H0 beibehalten,nicht signifikant
+Pearson: Sonnenschein,MIV,r,0.023271122658149835,1093,0.4417245270970748,H0 beibehalten,nicht signifikant
+Pearson: Wind,MIV,r,-0.020856023932911385,1093,0.49055338557002126,H0 beibehalten,nicht signifikant

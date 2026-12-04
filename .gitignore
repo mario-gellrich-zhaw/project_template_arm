@@ -1,2 +1,25 @@
 # Ignore all .docx - files
 *.docx
+
+# Geheimnisse / lokale Konfiguration
+.env
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+
+# Rohdaten (gross, per API reproduzierbar). data/share gehört ins Repository.
+data/raw/*
+!data/raw/.gitkeep
+
+# Datenbank-Dateien. Die Gruppe baut verkehr_wetter.db lokal aus data/share.
+*.db
+*.sqlite
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Abgabe-ZIP
+materials_group_*.zip
